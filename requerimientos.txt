@@ -1,2 +1,2 @@
-fastapi
+fasfastapi[all]
 uvicorn
